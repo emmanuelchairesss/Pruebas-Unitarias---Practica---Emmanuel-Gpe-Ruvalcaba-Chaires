@@ -1,0 +1,11 @@
+service\TaxService.class
+domain\Order.class
+domain\OrderItem.class
+external\IPaymentGateway.class
+repository\IOrderRepository.class
+service\OrderService.class
+com\mycompany\ordermanagementsystem\OrderManagementSystem.class
+repository\InMemoryOrderRepository.class
+external\IInventoryService.class
+service\DiscountService.class
+domain\Product.class

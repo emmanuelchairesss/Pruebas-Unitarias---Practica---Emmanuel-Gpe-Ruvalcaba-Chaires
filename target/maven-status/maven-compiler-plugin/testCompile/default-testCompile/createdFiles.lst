@@ -1,0 +1,6 @@
+domain\OrderTest.class
+service\TaxServiceTest.class
+domain\OrderItemTest.class
+domain\ProductTest.class
+service\DiscountServiceTest.class
+service\OrderServiceTest.class
